@@ -12,6 +12,7 @@ This project performs an exploratory data analysis (EDA) of an online retail dat
 - **Currency:** GBP (£)
 
 The dataset is downloaded directly from UCI through the notebook.
+After data cleaning, 524,878 transaction records were retained for analysis. Duplicate records, cancelled invoices, and invalid quantity or price values were removed. Records with missing CustomerID were retained for overall sales analysis.
 
 ## Objectives
 
